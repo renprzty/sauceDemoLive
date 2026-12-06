@@ -1,0 +1,1 @@
+@props(['status'])<span @class(['chip','pass'=>$status==='Pass','fail'=>$status==='Fail','blocked'=>$status==='Blocked'])><span aria-hidden="true">{{ ['Pass'=>'✓','Fail'=>'×','Blocked'=>'!'][$status] ?? '—' }}</span> {{ $status }}</span>

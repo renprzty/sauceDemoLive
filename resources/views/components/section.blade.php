@@ -1,0 +1,1 @@
+@props(['id','title','label'=>null])<section id="{{ $id }}" class="section" aria-labelledby="{{ $id }}-title">@if($label)<p class="eyebrow">{{ $label }}</p>@endif<h2 id="{{ $id }}-title">{{ $title }}</h2>{{ $slot }}</section>

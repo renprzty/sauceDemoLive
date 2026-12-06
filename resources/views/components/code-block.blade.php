@@ -1,0 +1,1 @@
+@props(['lines'])<pre tabindex="0" aria-label="Example portfolio assertion"><code>@foreach($lines as $line)@foreach($line as [$kind,$token])<span class="code-{{ $kind }}">{{ $token }}</span>@endforeach{{ "\n" }}@endforeach</code></pre>

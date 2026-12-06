@@ -1,0 +1,1 @@
+@props(['item'])<img src="/media/{{ $item['slug'] }}-960.webp" srcset="/media/{{ $item['slug'] }}-480.webp 480w, /media/{{ $item['slug'] }}-960.webp 960w" sizes="(max-width: 700px) 100vw, 45vw" width="{{ $item['width'] }}" height="{{ $item['height'] }}" alt="{{ $item['alt'] }}" loading="lazy" decoding="async">
